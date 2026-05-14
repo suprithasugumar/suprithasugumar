@@ -34,21 +34,21 @@ A web tool that analyses Instagram post data and predicts virality potential usi
 
 **Languages:** JavaScript · TypeScript · Dart · Python · SQL
 
-**Frontend:** React · Next.js · Tailwind CSS · shadcn/ui · Framer Motion · Chart.js · Flutter
+**Frontend:** React · Next.js · Tailwind CSS  · Flutter
 
-**Backend:** Node.js · Express.js · REST APIs · Supabase Edge Functions
+**Backend:** Node.js · Express.js · REST APIs 
 
 **Database:** Supabase (PostgreSQL) · Firebase Realtime Database · MongoDB · SQLite
 
-**Tools:** Git · Vite · Figma · Power BI · Tableau · VS Code
+**Tools:** Git · Vite  · VS Code
 
-**Mobile:** Flutter · Capacitor · PWA
+**Mobile:** Flutter 
 
 ---
 
 ## Currently
 
-- Completing 3rd year of M.Tech Integrated CSE at VIT Chennai
+- Completing 2rd year of M.Tech Integrated CSE at VIT Chennai
 - Building a car listing web platform for a real client (React + Node.js + MongoDB)
 - Open to **part-time / freelance / internship** roles in web or full-stack development
 
